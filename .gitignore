@@ -14,6 +14,17 @@
 /wp-content/backup-db/
 /wp-content/backups/
 
+# UpdraftPlus backups and logs
+/wp-content/updraft/
+
+# General WordPress backup & database rules (recommended)
+*.sql
+*.sql.gz
+*.zip
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/upgrade/
+
 # Ignore default plugins and themes; keep custom code tracked.
 /wp-content/plugins/*
 !/wp-content/plugins/custom-post-types-dp/
